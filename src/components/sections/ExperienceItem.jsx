@@ -6,7 +6,7 @@ export default function ExperienceItem({ role, company, dates, location, current
         <p className="font-mono text-xs text-muted mt-1">{location}</p>
         {current && (
           <p className="flex items-center gap-2 mt-2 font-mono text-xs text-signal">
-            <span className="rh-dot" /> current
+           
           </p>
         )}
       </div>

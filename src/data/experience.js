@@ -3,7 +3,7 @@ export const EXPERIENCE = [
     id: "dream-unicorn-tech",
     role: "Associate Programmer Intern",
     company: "Dream Unicorn Tech",
-    dates: "Jan 2026 – May 2026",
+    dates: "Jan 2026 – June 2026",
     location: "Pune",
     current: true,
     bullets: [
@@ -16,7 +16,7 @@ export const EXPERIENCE = [
     id: "canspirit-ai",
     role: "Software Development Intern",
     company: "Canspirit.ai",
-    dates: "Apr 2025 – Jul 2025",
+    dates: "Apr 2025 – Aug 2025",
     location: "Pune",
     current: false,
     bullets: [
